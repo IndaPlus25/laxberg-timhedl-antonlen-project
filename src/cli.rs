@@ -3,6 +3,11 @@ use colored::Colorize;
 
 use crate::{App, builder::{to_chunks}, file_handler::{load_file_interface, save_file_interface}, file_parser, voxelizer};
 
+const DEFAULT_COLOR: [f32; 4] = [1.0, 1.0, 1.0, 0.0];
+const STONE_COLOR: [f32; 4] = [136./255., 140./255., 141./255., 0.0];
+const GRASS_COLOR: [f32; 4] = [94./255., 157./255., 82./255., 0.0];
+const WATER_COLOR: [f32; 4] = [63./255., 118./255., 228./255., 0.6];
+
 #[derive(Debug)]
 pub enum CliCommand {
     Quit,
@@ -214,6 +219,7 @@ pub fn execute_cli_commands(app: &mut App, event_loop: &ActiveEventLoop, cmd: Cl
         },
         CliCommand::Clear => {
             app.chunks.clear();
+            app.colours = vec![DEFAULT_COLOR, DEFAULT_COLOR, STONE_COLOR, GRASS_COLOR, WATER_COLOR];
             reset_and_upload_world(app);            
         }
         CliCommand::Worldgen(on) => {
