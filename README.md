@@ -55,5 +55,39 @@ cd laxberg-timhedl-antonlen-project
 cargo run --release
 ```
 
+If using wsl we have had issues getting it to run normally, try this:
+```bash
+git clone https://github.com/IndaPlus25/laxberg-timhedl-antonlen-project.git
+
+cd laxberg-timhedl-antonlen-project
+
+WGPU_BACKEND=dx12 cargo run --release
+```
+
+## For testing
+
+For testing our showcase models, run these commands (make sure to use clear):
+```bash
+parse showcase/future_train_glb.glb 100
+
+parse showcase/medival_book_obj/medival_book.obj 200
+
+parse showcase/winter_scene_obj/Low_Poly_Winter_Scene.obj 75
+
+load showcase/op_winter_house.bin
+
+load showcase/op_mountain_landscape.bin
+
+load showcase/op_medival_book.bin
+
+load showcase/op_future_train.bin
+
+load showcase/op_bugatti.bin
+
+worldgen on
+
+change_color b 1 1 1 0.4
+```
+
 ## License
 MIT License
