@@ -7,8 +7,8 @@ A GPU-accelerated, raytraced voxel engine written in Rust and WGPU. Project Voxi
 
 | Name | Links |
 | :--- | :--- |
-| **Tim Hedlund** | [LinkedIn](#) • [Email](#) |
-| **Lucas Axberg** | [LinkedIn](#) • [Email](#) |
+| **Tim Hedlund** | [LinkedIn](https://www.linkedin.com/in/anton-lennstr%C3%B6m/) • [Email](mailto:timhedl@kth.se) |
+| **Lucas Axberg** | [LinkedIn](https://www.linkedin.com/in/anton-lennstr%C3%B6m/) • [Email](mailto:laxberg@kth.se) |
 | **Anton Lennström** | [LinkedIn](https://www.linkedin.com/in/anton-lennstr%C3%B6m/) • [Email](mailto:antonlen@kth.se) |
 
 ---
