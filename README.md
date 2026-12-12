@@ -1,5 +1,5 @@
 # Project Voxin 
-*By Google 2*
+*By Lucas Axberg, Tim Hedlund and Anton Lennström*
 
 A GPU-accelerated, raytraced voxel engine written in Rust and WGPU. Project Voxin features the ability to convert standard 3D models (`.glb` / `.obj`) into voxel environments in real-time, rendering them with advanced compute shaders and storing them in an ultra-optimized, bit-packed format.
 
